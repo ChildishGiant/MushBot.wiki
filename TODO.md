@@ -5,6 +5,7 @@
 * Isaac Wiki (again without scraping)
 * image macro system
 * Utils from old system
+* !help and equivalents
 
 Finished:
 * ~~Text commands~~
