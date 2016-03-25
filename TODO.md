@@ -9,4 +9,5 @@
 
 Finished:
 * ~~Text commands~~
+* ~~Tics~~
 * ~~Reinstate emotes.~~
